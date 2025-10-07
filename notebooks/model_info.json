@@ -1,0 +1,1 @@
+{"feature_columns": [" Destination Port", " Flow Duration"], "accuracy": 0.9387, "model_type": "RandomForest", "training_records": 2830743}
