@@ -8,9 +8,10 @@ numpy
 # Machine learning
 scikit-learn
 
-# Visualization (optional if used)
+# Visualization
 matplotlib
 seaborn
+plotly
 
 # Model saving/loading
 joblib
