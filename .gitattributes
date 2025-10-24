@@ -3,3 +3,7 @@
 "*.ipynb filter=lfs diff=lfs merge=lfs -text" 
 "data/** filter=lfs diff=lfs merge=lfs -text" 
 "notebooks/** filter=lfs diff=lfs merge=lfs -text" 
+*.csv filter=lfs diff=lfs merge=lfs -text
+*.pkl filter=lfs diff=lfs merge=lfs -text
+data/** filter=lfs diff=lfs merge=lfs -text
+cybersecurity-new/** filter=lfs diff=lfs merge=lfs -text
