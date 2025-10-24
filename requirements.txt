@@ -1,4 +1,16 @@
+# Streamlit for web app
 streamlit
+
+# Data handling
 pandas
 numpy
-plotly
+
+# Machine learning
+scikit-learn
+
+# Visualization (optional if used)
+matplotlib
+seaborn
+
+# Model saving/loading
+joblib
